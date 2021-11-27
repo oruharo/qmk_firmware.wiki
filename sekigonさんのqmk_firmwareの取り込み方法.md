@@ -16,7 +16,7 @@ $ git checkout -b dev/ble_micro_pro sekigon/dev/ble_micro_pro
 $ git branch -v
 ■結果
 * dev/ble_micro_pro 37b63c5724 v0.11.0
-  master            59e1513477 Revert "handwired/split89 Layout Macro Refactor (#15210)" (#15284)
+  master            d6a6617d40 update the firmware
 
 $ git push origin dev/ble_micro_pro
 ■結果
